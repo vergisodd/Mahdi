@@ -29,8 +29,8 @@ data into decisions that actually change something.
 
 | Area | Link |
 |:---|:---|
-| 🗄️ SQL | [$389K E-Commerce Return Analysis](https://github.com/vergisodd/389K-Recovery-Opportunity-SQL-Driven-Return-Analysis-for-E-Commerce) |
-| 🐍 Python | *coming soon* |
+| 🗄️ SQL / Business Analytics | [$389K E-Commerce Return Analysis](https://github.com/vergisodd/389K-Recovery-Opportunity-SQL-Driven-Return-Analysis-for-E-Commerce) |
+| 🐍 Python / Machine Learning | [Credit Risk Intelligence System](https://github.com/vergisodd/Credit-Risk-Intelligence-System) |
 | 📊 R | *coming soon* |
 | 📉 Data Visualization | *coming soon* |
 
